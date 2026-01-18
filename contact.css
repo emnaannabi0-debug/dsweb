@@ -1,0 +1,97 @@
+body {
+    background-color: #eef3ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.contenu {
+    width: 70%;
+    margin: auto;
+    padding: 30px;
+}
+
+.titre {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.titre h2 {
+    color: #1e3a8a;
+}
+
+.boite-contact {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.15);
+    line-height: 2;
+    font-size: 16px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"], input[type="reset"] {
+    width: auto;
+    padding: 10px 20px;
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover {
+    background-color: #ffd700;
+    color: black;
+}
+
+.boite-contact a {
+    color: #1e3a8a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boite-contact a:hover {
+    text-decoration: underline;
+    color: #ffd700;
+}
+
+footer {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}

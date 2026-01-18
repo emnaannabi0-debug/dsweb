@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eef3ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.contenu {
+    width: 88%;
+    margin: auto;
+    padding: 25px 0 40px 0;
+}
+
+.titre {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.titre h2 {
+    color: #1e3a8a;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.titre p {
+    color: #374151;
+}
+
+.bloc {
+    background: white;
+    border: 2px solid #1e3a8a;
+    border-radius: 14px;
+    padding: 16px;
+    margin: 18px 0;
+    box-shadow: 4px 4px 12px rgba(0,0,0,0.12);
+}
+
+.bloc h2 {
+    color: #1e3a8a;
+    font-size: 20px;
+}
+
+.semestre {
+    margin-bottom: 18px;
+}
+
+.semestre h3 {
+    color: #1e3a8a;
+    margin: 0 0 10px 0;
+    font-size: 18px;
+}
+
+.box {
+    background: white;
+    border: 1px solid #d1d5db;
+    border-radius: 14px;
+    padding: 16px 18px;
+    box-shadow: 2px 3px 10px rgba(0,0,0,0.10);
+}
+
+.box ul {
+    padding-left: 22px;
+}
+
+.box li {
+    margin: 7px 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.projets {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 15px;
+}
+
+.projet {
+    background: white;
+    border: 2px solid #1e3a8a;
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 4px 4px 12px rgba(0,0,0,0.12);
+}
+
+.projet h3 {
+    color: #1e3a8a;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.projet p {
+    color: #374151;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.projet ul {
+    padding-left: 20px;
+}
+
+.projet li {
+    margin: 6px 0;
+    color: #374151;
+    line-height: 1.5;
+}
+
+footer {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+@media (max-width: 1100px) {
+    .projets {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .projets {
+        grid-template-columns: 1fr;
+    }
+}

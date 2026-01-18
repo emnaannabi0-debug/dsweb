@@ -1,0 +1,117 @@
+/* ===== STYLE GENERAL ===== */
+
+body {
+    background-color: #eaf2ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== ENTETE ===== */
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* ===== CONTENU ===== */
+
+.contenu {
+    width: 85%;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ===== BLOC ACCUEIL ===== */
+
+.bloc-accueil {
+    background-color: white;
+    border: 2px solid #1e3a8a;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 3px 3px 10px gray;
+}
+
+.bloc-accueil h2 {
+    color: #1e3a8a;
+    margin-top: 0;
+    text-align: center;
+}
+
+/* ===== LIGNE PHOTO + TEXTE ===== */
+
+.ligne-accueil {
+    width: 100%;
+}
+
+/* ===== PHOTO ===== */
+
+.photo-profil {
+    width: 260px;
+    float: left;
+}
+
+.photo-profil img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #1e3a8a;
+}
+
+/* ===== TEXTE ===== */
+
+.texte-profil {
+    width: calc(100% - 300px);
+    float: right;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Nettoyage float */
+
+.ligne-accueil::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+/* ===== RESPONSIVE SIMPLE ===== */
+
+@media (max-width: 800px) {
+
+    .photo-profil {
+        float: none;
+        margin: auto;
+        text-align: center;
+    }
+
+    .texte-profil {
+        width: 100%;
+        float: none;
+        margin-top: 15px;
+    }
+}
